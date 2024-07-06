@@ -26,22 +26,38 @@ You can either make your own folders similar to the structure example given, or 
 
 ![Name](https://i.imgur.com/IVTlPdb.png)
 
+Can be anything, but I use the name of the head I am adding. This way it can be easily defined in the vfx files.
+
 ## VisualResource
 
 ![VisualResource](https://i.imgur.com/nPvboan.png)
+
+Add the ID from your assets visualbank here and click update.
 
 ## Unique UUID
 
 ![Unique UUID](https://i.imgur.com/1sY3t4V.png)
 
+This button generates unique UUIDs where they are needed.
+
 ## File Path
 
 ![File Path](https://i.imgur.com/PUqjZ4e.png)
+
+Locate where your MaterialGroups folder is, so when using Add to your files it knows where to look
 
 ## Save
 
 ![](https://i.imgur.com/u5N1HUQ.png)
 
+Use this to save the base files your entries need adding to if you don't already have them
+
+Add the new entries we made via updating with the VisualResource and Generate unique UUIDs to the main files in our mod. If you don't have those files please use the Save button first
+
 # Using your CharacterCreationAppearanceVisuals
 
 ![](https://i.imgur.com/fcUxl7T.png)
+
+Use this if your CharacterCreationAppearanceVisuals already has a lot of entries. May need using more than once. If many entries it can take some time to finish. Have one of the MaterialGroups open in your editing software to watch them be added. A pop up message will appear when it has finished.
+
+Due to using CCAV file it adds all from it at once, I use this naming for Mod Name + version number. So if adding new heads from update 1.0.1.0 I would write My Head Mod 1.0.1.0
