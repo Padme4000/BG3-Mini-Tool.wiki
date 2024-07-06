@@ -93,7 +93,7 @@ Now you have your 37 base files setup, we can about adding the data we inputted 
 
 You can now click the "Add the new entries to your mod" button, this will add the VisualResource you defined + the name you gave it to all 37 files in the folder you defined in the File Path section.
 
-# Using your CharacterCreationAppearanceVisuals
+# Adding multiple heads at a time
 
 First like the first part of the tutorial we need to fill in the File Path. So this tiny section will be repeated.
 
@@ -107,7 +107,7 @@ If this is correct you can click on the `Locate MaterialGroups folder` this will
 
 Once found and you press okay it will copy the path to box below the button. This is what the tool then uses for other buttons on the same page.
 
-## Now adding all your heads to the 37 vfx files
+## Adding your heads via the CharacterCreationAppearanceVisuals
 
 ![](https://i.imgur.com/eZwCWgY.png)
 
